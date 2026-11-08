@@ -1,14 +1,17 @@
 # Awesome CLI Coding Agents
 
+> **Fork notice:** This is RollNuts’ reference fork of
+> [bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents).
+> Visit the upstream repository for current curation and submit list additions there.
+> Star counts below describe the listed projects, not this fork.
+
 <p align="center">
   <img src="banner.png" alt="Awesome CLI Coding Agents" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="https://github.com/bradAGI/awesome-cli-coding-agents/stargazers"><img src="https://img.shields.io/github/stars/bradAGI/awesome-cli-coding-agents?style=social" alt="Stars"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
-  <a href="https://github.com/bradAGI/awesome-cli-coding-agents/blob/main/LICENSE"><img src="https://img.shields.io/github/license/bradAGI/awesome-cli-coding-agents" alt="License"></a>
 </p>
 
 A curated list of **90+ CLI coding agents** — AI-powered tools that live in your terminal, read/edit repos, and run commands — plus the **harnesses** that orchestrate, sandbox, or extend them.
